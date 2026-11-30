@@ -1,0 +1,221 @@
+{
+  "date": "2026-11-30",
+  "label": "24–30 Kasım 2026",
+  "items": [
+    {
+      "title": "Yapay zekâ ajanı ilk kez kart yerine banka hesabından ödedi: Papa John's, TrueLayer ve Lloyds",
+      "summary": "İngiltere'de Papa John's'un sipariş ajanı, gerçek bir müşterinin pizzasını açık bankacılıkla bağlanmış hesabından ödedi. Müşteri banka uygulamasında bir kez talimat veriyor ve işlem başına ya da aylık üst sınır koyuyor. Banka her ödemeyi bu sınıra göre kontrol ediyor; ajan hesap numarası veya şifre görmüyor. Pilot FCA'nın deney alanında yapıldı; dolandırıcılıkta sorumluluk henüz belirsiz.",
+      "category": "ai",
+      "region": "dunya",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/news/payment-methods/2026/truelayer-and-papa-johns-pit-pay-by-bank-against-cards-in-agentic-commerce/",
+      "read_min": 2,
+      "coverage": 6,
+      "more": [
+        {
+          "source": "Open Banking Expo",
+          "url": "https://openbankingexpo.com/news/papa-johns-and-truelayer-partner-with-lloyds-to-complete-uks-first-agentic-pay-by-bank-payment"
+        }
+      ],
+      "date": "2026-11-27"
+    },
+    {
+      "title": "İngiltere FCA, finansta yapay zekâ ajanları için beklentilerini açıkladı",
+      "summary": "FCA, ajan kullanan veya geliştiren firmalara mevcut kuralların aynen geçerli olduğunu hatırlattı. Bankalar, müşterinin kendi ajanından gelen ödeme talimatını kabul edip etmeyeceğine ve sorumluluk kurallarına karar vermeli. Kurum; dolandırıcılık, ele geçirilmiş ajanlar ve gereğinden geniş yetkileri başlıca riskler olarak sayıyor. Geliştiriciler ürünü sunmadan önce FCA ile görüşmeli.",
+      "category": "ai",
+      "region": "dunya",
+      "source": "Finance Magnates",
+      "url": "https://www.financemagnates.com/forex/fca-calls-on-financial-ai-agent-developers-to-engage-regulators-before-launch/",
+      "read_min": 3,
+      "coverage": 4,
+      "more": [
+        {
+          "source": "Freshfields",
+          "url": "https://www.freshfields.com/en/our-thinking/blogs/risk-and-compliance/agentic-ai-the-uk-fca-sets-out-expectations-for-firms-and-providers-102ob2g"
+        }
+      ],
+      "date": "2026-11-24"
+    },
+    {
+      "title": "Brezilya Merkez Bankası, her Pix transferine anlık dolandırıcılık puanı verecek",
+      "summary": "Brezilya'nın anlık ödeme sistemi Pix için 2027 planında, her işleme gerçek zamanlı bir dolandırıcılık olasılığı puanı hesaplanması var. Puan bankalara gidecek; banka para çıkmadan transferi onaylayabilecek veya reddedebilecek. Önleyici red için asgari kurallar ve yanlış gönderilen parayı geri alma aracı da planda. 2026'da dolandırıcılık iade mekanizması MED 2.0 zaten devreye girmişti.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027",
+      "read_min": 3,
+      "coverage": 3,
+      "date": "2026-11-26"
+    },
+    {
+      "title": "Visa, Brezilya'da bankalarla üç ajan ödeme pilotunu tamamladı",
+      "summary": "Visa, Banco do Brasil, Santander/Getnet, Livelo ve Clustter ile yapay zekâ ajanlarının sohbet içinde kartla ödeme yaptığı üç pilotu bitirdi. Banco do Brasil ajan işlemleri için onay katmanını sağladı. Ajanlar kart numarası yerine token kullanıyor; tekrar eden alımlar müşterinin önceden verdiği izin sınırında yapılıyor. Visa bunun Brezilya'da ticari lansman olmadığını vurguluyor.",
+      "category": "ai",
+      "region": "dunya",
+      "source": "TI Inside",
+      "url": "https://tiinside.com.br/26/11/2026/visa-conclui-tres-pilotos-de-comercio-agentico-no-brasil-com-livelo-getnet-e-clustter/",
+      "read_min": 4,
+      "coverage": 4,
+      "date": "2026-11-26"
+    },
+    {
+      "title": "HSBC'nin Hong Kong doları stabil koini RedCoin ilk ayında 100 bin kullanıcıyı geçti",
+      "summary": "Lisanslı stabil koin RedCoin, HSBC'nin PayMe uygulaması içinde 23 Ekim'de kullanıma açıldı. Kişiden kişiye transfer, PayMe üye işyerlerinde ödeme ve tokenlaştırılmış para piyasası fonu alımında kullanılıyor. Banka henüz aktif kullanıcı ve işlem hacmi açıklamadı; varlık yönetimi ve kurumsal hizmetlere kademeli genişleme planlıyor.",
+      "category": "ai",
+      "region": "dunya",
+      "source": "Yahoo Finance (CoinGape)",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/hsbc-redcoin-stablecoin-surpasses-100k-081738734.html",
+      "read_min": 3,
+      "coverage": 2,
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Godfather Tech: Kurbanlarının SMS'lerini yapay zekâya okutup en zengini seçen Android zararlısı",
+      "summary": "CloudSEK'in bulduğu kit Telegram'da kiralanıyor; sahte devlet, flört ve Chrome/Google Play uygulamalarıyla bulaşıyor. Erişilebilirlik ve SMS izni alınca 182 bankada sahte giriş ekranı açıyor, tek seferlik kodları çalıyor, yüz doğrulamayı aşmak için video kaydediyor. Çalınan SMS'leri bir dil modeline okutup kurbanın mali durumunu tahmin ediyor. İşlem sırasında sahte güncelleme ekranıyla gizleniyor.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "read_min": 5,
+      "date": "2026-11-30"
+    },
+    {
+      "title": "\"I See You\": 170'ten fazla ABD bankasını taklit eden 818 sahte site kiralık oltalama hizmeti olarak işletiliyor",
+      "summary": "Kurban SMS veya e-postayla \"olağandışı havale\" uyarısı alıp sahte banka giriş sayfasına yönlendiriliyor; çalınan bilgiler Telegram botlarına gidiyor. Kiti bir kişi yazıp lisanslıyor, kampanyaları başkaları yürütüyor. Siteler Cloudflare arkasında gizlense de KELA eski DNS kayıtlarıyla 21 gerçek sunucuyu buldu. Bankalara ucuz alan adlarındaki benzer siteleri izlemesi öneriliyor.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "KELA",
+      "url": "https://www.kelacyber.com/blog/818-fake-us-banking-sites-pre-holiday-phishing-campaign-exposed/",
+      "read_min": 6,
+      "date": "2026-11-25"
+    },
+    {
+      "title": "Fortinet: Yılbaşı alışverişi öncesi 4.400'ü aşkın zararlı site ve perakendeciye göre satılan çalıntı oturumlar",
+      "summary": "FortiGuard, alışveriş temalı 24 bin yeni alan adından 4.400'ünün zararlı olduğunu, en çok kargo temasının kullanıldığını tespit etti. Bilgi çalan zararlılardan elde edilen kayıtlar mağazaya göre ayrılıp satılıyor; çalınan oturum çerezleri şifresiz hesap ele geçirmeye yarıyor. Pazarda çok faktörlü doğrulamayı aştığı iddia edilen oltalama kitleri ve kart deneme araçları da var.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/2026/11/26/fortinet-holiday-shopping-cyber-threats-report/",
+      "read_min": 5,
+      "date": "2026-11-26"
+    },
+    {
+      "title": "Kaspersky: Sahte banka ve ödeme sitelerine erişim girişimleri bir yılda üç katına çıktı",
+      "summary": "Kaspersky, Ocak–Ekim 2026'da sahte mağaza, banka ve ödeme sitelerine 19 milyon erişim girişimini engelledi. Hedeflerin yaklaşık yüzde 28'i banka, yüzde 27'si ödeme sistemleri. Şirkete göre yapay zekâ ve otomasyon oltalama saldırılarının sayısını artırıyor. Kullanıcılara alan adını kontrol etmeleri ve iki aşamalı doğrulama kullanmaları öneriliyor.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "Cumhuriyet (AA)",
+      "url": "https://www.cumhuriyet.com.tr/turkiye/kasim-indirimlerinde-dolandiricilik-tehlikesi-19-milyon-girisim-engellendi-2558901",
+      "read_min": 3,
+      "date": "2026-11-24"
+    },
+    {
+      "title": "Aydın merkezli 5 ilde kiralık hesap ağı: 6.051 IBAN üzerinden 1,76 milyar liralık akış",
+      "summary": "Yasa dışı bahis ve siber dolandırıcılık gelirlerinin binlerce kiralık hesaptan geçirildiği tespit edildi. Yetkililere göre para önce yerli, sonra yurt dışı kripto platformlarına ve izlenemeyen soğuk cüzdanlara aktarıldı. Kullanılan IBAN'lar MASAK'a bildirildi. Haber, hesap kiralamanın dolandırıcılık parasının aklanmasındaki rolünü bir kez daha gösteriyor.",
+      "category": "fraud",
+      "region": "tr",
+      "source": "Saray Medya (İHA)",
+      "url": "https://www.saraymedya.com/haber/siber-dolandiricilikta-1-7-milyar-tl-lik-islem-31-supheli-adliyede_328553/",
+      "read_min": 1,
+      "coverage": 1,
+      "date": "2026-11-27"
+    },
+    {
+      "title": "ABD'nin dolandırıcılık operasyonu, sahte ceza ve sınır dışı tehditli arama yöntemlerini ortaya çıkardı",
+      "summary": "ABD Adalet Bakanlığı, 400'ü aşkın davada 800'den fazla şüpheliyi hedef alan dolandırıcılık operasyonunu açıkladı. Cezaevlerine kaçırılan telefonlarla sahte \"jüri cezası\" aramaları, sınır dışı tehdidiyle para isteyen çağrı merkezleri ve yaşlıların bilgilerini satan veri aracıları tespit edildi. 1,4 milyondan fazla sahte site ve hesap kapatıldı, binlerce kişi önceden uyarıldı.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/2026/11/27/doj-scam-crackdown-800-scammers/",
+      "read_min": 3,
+      "coverage": 2,
+      "date": "2026-11-27"
+    },
+    {
+      "title": "ABD Hazinesi'nin mali suçlar birimi FinCEN'e siber saldırı: Bazı sistemler kapatıldı",
+      "summary": "Bankaların şüpheli işlem bildirimlerini aldığı FinCEN, sistemlerinin bir kısmına yetkisiz erişim olduğunu açıkladı ve önlem olarak bazı servisleri kapattı. Bildirim sitesi çalışıyor; 18 Kasım–29 Aralık arası raporlar için süre 30 Aralık'a uzatıldı. Bankaların işlem izleme yükümlülükleri sürüyor. FBI ve CISA inceliyor; veri tabanlarına erişildiğine dair kanıt yok.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "The Record",
+      "url": "https://therecord.media/treasury-fincen-takes-systems-offline-after-cyber-incident",
+      "read_min": 3,
+      "coverage": 4,
+      "more": [
+        {
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html"
+        }
+      ],
+      "date": "2026-11-25"
+    },
+    {
+      "title": "1Password'e bir çalışanın GitHub hesabı üzerinden sızıldı",
+      "summary": "Saldırgan, ele geçirilen çalışan hesabıyla kaynak koda erişip arka uç servislere zararlı kod gönderdi ve müşteri yönetim verilerini çekti. Ad, e-posta, kurtarma e-postası token'ları ve doğrulama parametreleri etkilendi. Kasa içerikleri ve şifreleme anahtarlarına ulaşılmadı. Şirket kurtarma kodunu 6 rakamdan 10 karakterli koda uzattı; kullanıcılar hedefli oltalamaya karşı dikkatli olmalı.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
+      "read_min": 2,
+      "coverage": 5,
+      "more": [
+        {
+          "source": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/11/26/1password-breach-github-customer-records/"
+        }
+      ],
+      "date": "2026-11-26"
+    },
+    {
+      "title": "SAP siber olayı doğruladı: Çalınan oturum token'larıyla GitHub'daki kodun değiştirildiği iddia ediliyor",
+      "summary": "SAP şüpheli etkinlik tespit ettiğini, müşteri iş verilerine erişildiğine dair kanıt olmadığını açıkladı. Alman basınına göre saldırganlar çalışanların giriş token'larını çalıp GitHub'daki kodu kopyaladı ve değiştirdi. SAP'nin imzalama anahtarlarını yenilediği ve otomatik geliştirmeyi durdurduğu bildiriliyor. Değiştirilmiş kodun müşterilere ulaştığına dair bilgi yok.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+      "read_min": 2,
+      "coverage": 4,
+      "date": "2026-11-27"
+    },
+    {
+      "title": "X'e Türkiye üzerinden kurulan sistemlerle saldırı iddiası: İstanbul'da soruşturma",
+      "summary": "X Corp.'un şikâyetiyle açılan soruşturmada, platform altyapısına Türkiye üzerinden kurulan bilişim sistemleriyle saldırıldığı iddia ediliyor. Ele geçirilen hesaplar arasında ABD'li üst düzey yetkililer, şirket yöneticileri, markalar ve bir milletvekili var. Erişimin nasıl sağlandığı ve verilerin satılıp satılmadığı henüz açıklanmadı.",
+      "category": "siber",
+      "region": "tr",
+      "source": "CNN Türk",
+      "url": "https://cnnturk.com/turkiye/xe-turkiye-kaynakli-siber-saldiri-abdli-siyasiler-ve-turk-milletvekili-hedeflenmis-3499225",
+      "read_min": 2,
+      "coverage": 4,
+      "date": "2026-11-29"
+    },
+    {
+      "title": "Radware'in bulut WAF hizmetinde müşterilerin bulut erişim anahtarları açığa çıktı",
+      "summary": "Radware'in bulut web uygulama güvenlik duvarına ait bir iç yönetim arayüzü, kimlik doğrulama olmadan internete açık kalmıştı. Saldırgan bazı müşterilerin kayıtları AWS, Azure veya SFTP'ye aktarmak için kullandığı anahtarları ele geçirdi. Koruma hizmeti kesilmedi; müşterilerden bu anahtarları yenilemeleri ve 19 Kasım'dan beri depolama erişim kayıtlarını incelemeleri istendi.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
+      "read_min": 2,
+      "date": "2026-11-24"
+    },
+    {
+      "title": "Kaspersky: Keenadu zararlısı 220 binden fazla Android cihazda fabrikadan yüklü geliyor",
+      "summary": "Keenadu, üretici veya taşeron aşamasında cihaz yazılımına yerleştiriliyor; sistem bölümünde durduğu için antivirüsle silinemiyor. Yaklaşık iki buçuk ay sessiz kalıp sunucudan komut gelince her uygulamaya kod enjekte edebiliyor. Şimdilik reklam tıklama dolandırıcılığında kullanılıyor; kripto hırsızlığı ve hesap ele geçirme de mümkün.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/2026/11/26/keenadu-malware-android-devices/",
+      "read_min": 2,
+      "date": "2026-11-26"
+    },
+    {
+      "title": "KVKK 11 ihlal bildirimi yayımladı: Kredi danışmanlık firmasında 770 bin kişinin kredi geçmişi sızdı",
+      "summary": "İnteraktif Kredi Danışmanlık'ta saldırgan bir yöneticinin şifresiyle CRM paneline girdi; kimlik, gelir, kredi ve ödeme geçmişi bilgileri etkilendi. Cleverbridge'de 136 bin kişinin kart bilgileri, güvenlik koduyla birlikte sızdı. Bu veriler hedefli sosyal mühendislik ve kart dolandırıcılığında kullanılabilir.",
+      "category": "siber",
+      "region": "tr",
+      "source": "Memurlar.net",
+      "url": "https://www.memurlar.net/haber/1185259/kvkk-11-kurulus-icin-veri-ihlali-bildirimi-yayimladi.html",
+      "read_min": 7,
+      "date": "2026-11-26"
+    }
+  ]
+}
