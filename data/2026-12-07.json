@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-07",
+  "label": "1–7 Aralık 2026",
+  "items": [
+    {
+      "title": "ABD'li bankalar, yapay zekâ ajanlarının yol açtığı kayıpları müşteriye yüklemek istiyor; Kaliforniya inceliyor",
+      "summary": "Wells Fargo ve Citi yeni sözleşmelerinde, müşterinin hesabına bağladığı yapay zekâ ajanının (kullanıcı adına işlem yapan yazılım) işlemlerini müşterinin kendi işlemi sayıyor ve araştırma yapmayacağını söylüyor. Kaliforniya tüketici kurumu bunun yetkisiz işlemlerde müşteri sorumluluğunu sınırlayan kurallarla çelişebileceğini düşünüyor. Ajanın yetkisini aşan işlemde zararı kimin üstleneceği belirsiz.",
+      "category": "ai",
+      "region": "dunya",
+      "source": "Reuters (Investing.com)",
+      "url": "https://www.investing.com/news/stock-market-news/us-banks-face-pushback-on-efforts-to-shift-liability-for-ai-agents-to-consumers-5070296",
+      "read_min": 3,
+      "coverage": 2,
+      "more": [
+        {
+          "source": "The FINANCIAL",
+          "url": "https://finchannel.com/ai-agents-and-bank-accounts-california-questions-banks-new-liability-terms/144375/ai/2026/12/"
+        }
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Mastercard ve Krungthai: Yapay zekâ ajanı kart yerine banka hesabından anlık ödeme yaptı",
+      "summary": "Tayland'da bir yapay zekâ ajanı, ulusal anlık ödeme sistemi PromptPay'in \"ödeme iste\" servisi üzerinden doğrudan banka hesabından ödeme yaptı. Ajanın kimliği ve kullanıcının talimatı Mastercard Agent Pay çerçevesiyle doğrulanıyor, talimat değiştirilemez bir kayıt olarak saklanıyor. Satıcı mevcut altyapısıyla ödemeyi alabiliyor; kart yerine hesap kullanılması ajan ödemelerinde yeni bir kanal açıyor.",
+      "category": "ai",
+      "region": "dunya",
+      "source": "The Paypers",
+      "url": "https://thepaypers.com/payments/news/mastercard-and-krungthai-bank-test-account-payments-for-ai-agents",
+      "read_min": 3,
+      "coverage": 5,
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Tapuda güvenli ödeme sistemi başladı: Para, devir tamamlanana kadar havuz hesabında bekliyor",
+      "summary": "Ticaret Bakanlığı'nın sisteminde satıcı Web Tapu'da işlemi başlatıyor, alıcı SMS ile gelen referans numarasını kendi bankasının uygulamasına girip tutarı havuz hesabına gönderiyor. Para bloke edilmeden tapu devri yapılmıyor, devirden sonra satıcıya geçiyor, iptalde alıcıya dönüyor. Dolandırıcılık ve hırsızlık riskine karşı tasarlanan sistem şimdilik isteğe bağlı; 10 banka katılıyor.",
+      "category": "fraud",
+      "region": "tr",
+      "source": "T.C. Ticaret Bakanlığı",
+      "url": "https://ticaret.gov.tr/haberler/tasinmaz-satislarinda-guvenli-odeme-sistemi-1-aralik-2026-tarihinde-uygulamaya-aliniyor",
+      "read_min": 2,
+      "coverage": 6,
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Visa, davranış analiziyle fraud tespit eden BioCatch'i satın almayı tamamladı",
+      "summary": "BioCatch, dijital bankacılık oturumlarında tuşlama, dokunma ve fare hareketi gibi 3.000'i aşkın davranış sinyalini inceleyerek kullanıcının gerçek müşteri mi, baskı altında mı, yoksa dolandırıcı mı olduğunu anlık değerlendiriyor. Visa bu teknolojiyi kendi fraud ve risk hizmetlerine katacak. Hedef hesap ele geçirme, manipülasyonla yaptırılan ödemeler ve para katırı hesaplarını yakalamak.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "BioCatch",
+      "url": "https://www.biocatch.com/press-release/visa-completes-acquisition-of-biocatch",
+      "read_min": 2,
+      "coverage": 6,
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Akbank, Claude modellerini kendi veri merkezinde çalıştıran AWS altyapısını deniyor",
+      "summary": "AWS ve Anthropic, Claude modellerinin bulut yerine kurumun kendi veri merkezinde çalışabilmesini sağlayan altyapıyı duyurdu. Verinin nerede tutulacağına dair sıkı kurallara uyan bankalar için bu, hassas veriyi dışarı çıkarmadan büyük dil modeli kullanma imkânı demek. Akbank bunu Türkiye'de ilk değerlendirenlerden; müşteri taleplerine daha hızlı yanıt ve risk yönetiminde kullanmayı planlıyor.",
+      "category": "ai",
+      "region": "tr",
+      "source": "LOG",
+      "url": "https://log.com.tr/claude-modellerini-musteri-veri-merkezlerine-getiren-aws-altyapisini-turkiyede-ilk-degerlendirenlerden-biri-akbank-oldu/",
+      "read_min": 2,
+      "coverage": 3,
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Mastercard Türkiye araştırması: Yapay zekâya güven, iş ödemeye gelince düşüyor",
+      "summary": "Katılımcıların yüzde 66'sı yapay zekânın dolandırıcılıkta kullanılmasından endişeli; dolandırıcılık tespitinde yapay zekâya güvenenler yalnızca yüzde 26. Çoğunluk ürün seçimini yapay zekâya bırakmaya razı, ama son ödeme kararını kendinde tutmak istiyor. Ödeme bilgilerini korumada en çok bankalara (yüzde 58) güveniliyor.",
+      "category": "ai",
+      "region": "tr",
+      "source": "Capital",
+      "url": "https://www.capital.com.tr/haberler/tum-haberler/yapay-zekaya-guven-odeme-soz-konusu-olunca-dusuyor",
+      "read_min": 2,
+      "coverage": 5,
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Avrupa Ödemeler Konseyi: Dolandırıcılık artık birden çok kanalı birleştiren zincirler halinde",
+      "summary": "EPC'nin 2026 raporuna göre tek bir saldırı sosyal mühendislik, mobil zararlı yazılım ve meşru doğrulama adımlarının kötüye kullanımını birleştirip kart, dijital cüzdan, anlık ödeme ve katır hesaplarına yayılıyor. Banka çalışanı taklidi, NFC aktarma saldırıları ve QR kod manipülasyonu öne çıkıyor. Rapor, hiçbir kurum zincirin tamamını görmediği için kurumlar arası bilgi paylaşımını öneriyor.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "The Paypers",
+      "url": "https://thepaypers.com/fraud-and-fincrime/news/epc-report-finds-ai-and-impersonation-are-reshaping-payment-fraud",
+      "read_min": 3,
+      "coverage": 3,
+      "date": "2026-12-03"
+    },
+    {
+      "title": "TZRat: Telefonu kendine bağlayıp ekranı fark ettirmeden canlı yayınlayan Android zararlısı",
+      "summary": "ESET'in bulduğu TZRat, Chrome kılığında yayılıyor ve erişilebilirlik izni aldıktan sonra sahte yükleme ekranının arkasında geliştirici modunu açıp telefonu kablosuz hata ayıklamayla kendine bağlıyor. Böylece ekranı uyarı göstermeden canlı izletiyor, şifre ve ekran kilidi PIN'ini çalıp sahte giriş ekranı açabiliyor. Kaldırılmayı engelliyor; Play Protect bilinen sürümleri engelliyor.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens",
+      "read_min": 3,
+      "coverage": 10,
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Yüksek getiri vaadiyle yatırım dolandırıcılığı: Eskişehir ve Diyarbakır merkezli iki operasyon",
+      "summary": "Eskişehir'deki şebeke dijital uygulamalardaki reklam ve ilanlarla yüksek kâr vaat ederek kurban topladı; hesaplarda yaklaşık 21 milyar liralık işlem hacmi tespit edildi. Diyarbakır merkezli operasyonda ise ABD'li bir yatırım kurumu izlenimi veren sahte site kullanıldı. Reklamla gelen yüksek getiri teklifleri ve tanınmış kurum görünümlü siteler en yaygın tuzak olmayı sürdürüyor.",
+      "category": "fraud",
+      "region": "tr",
+      "source": "Habertürk",
+      "url": "https://yerel-haberler.haberturk.com/eskisehir-haberleri/eskisehirde-21-milyar-tl-islem-hacimli-siber-dolandiricilik-operasyonu-36-gozalti-119542004",
+      "read_min": 1,
+      "more": [
+        {
+          "source": "A Haber (Diyarbakır)",
+          "url": "https://www.ahaber.com.tr/yasam/2026/12/05/diyarbakir-merkezli-12-ilde-siber-dolandiricilik-operasyonu"
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Yapay zekâ şifrelemenin temelini sarstı: Anthropic'in bulgusu ve NSA'dan acil geçiş çağrısı",
+      "summary": "Anthropic, yayımlanmamış bir Claude modelinin kuantum sonrası şifrelemenin dayandığı kafes yapılarına karşı yeni bir saldırı yolu bulduğunu açıkladı; uzmanlara göre pratikte uygulanamaz. Ardından NSA, yapay zekâ bulgularını gerekçe gösterip kuantuma dayanıklı şifrelemeye geçişin hızlanmasını istedi. Uzmanların önerisi: geçişi sürdürmek ve şifrelemeyi kolay değiştirilebilir kılmak.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+      "read_min": 3,
+      "coverage": 10,
+      "more": [
+        {
+          "source": "Fortune",
+          "url": "https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/"
+        }
+      ],
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Merkez bankaları: En büyük ödeme sağlayıcısının bir günlük kesintisi finansal istikrarı tehdit eder",
+      "summary": "OMFIF anketine katılan 25 merkez bankasının yüzde 70'inden fazlası, en büyük ödeme sağlayıcısının 24 saatlik kesintisini kritik ya da önemli tehdit sayıyor. Yüzde 92'si ülkesinde çevrimdışı ödeme imkânının olmadığını veya sınırlı kaldığını söylüyor. Yüzde 71'i çevrimdışı ödemenin kamu müdahalesi gerektiren en acil konulardan biri olduğunu düşünüyor.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/05/central-banks-cyberattacks-payments-paychecks/",
+      "read_min": 4,
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Fransız bankası BRED siber saldırı sonrası internet ve mobil bankacılığı kapattı",
+      "summary": "BPCE grubundaki BRED Banque Populaire, 1 Aralık'taki saldırıda veri sızdığını doğruladı ve sahte para hareketlerini önlemek için web sitesi, uygulamalar ve bazı işlemleri geçici olarak durdurdu. Banka şimdilik saldırıya bağlı sahte işlem görmediğini açıkladı.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "Next",
+      "url": "https://next.ink/brief-article/bred-banque-populaire-victime-dune-cyberattaque-le-site-web-et-les-apps-suspendus/",
+      "read_min": 1,
+      "coverage": 10,
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Standard Chartered'ın dijital bankacılığı Asya ve Afrika'da bir günü aşkın kesildi",
+      "summary": "Hong Kong, Hindistan, Singapur, Pakistan, Kenya ve Botsvana'da müşteriler hafta sonu internet ve mobil bankacılığa erişemedi; Singapur'daki kesinti 24 saati aştı. Singapur Para Otoritesi, hizmetin bankanın birkaç pazarda ek siber güvenlik kontrolleri devreye alma kararıyla durdurulduğunu açıkladı.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/06/standard-chartered-suffers-widespread-digital-banking-outage-including-in-hong-kong-india-and-singapore",
+      "read_min": 2,
+      "coverage": 3,
+      "date": "2026-12-06"
+    },
+    {
+      "title": "Singapur'da iki finans kuruluşunda sızıntı; MAS sektörü yüksek alarma aldı",
+      "summary": "Azalea Investment Management ve UOB Kay Hian'da yetkisiz erişimle müşteri kişisel verileri çalındı; yetkisiz işlem tespit edilmedi. MAS, yapay zekâ kullanan saldırganların hız ve ölçeğine dikkat çekerek sektörü yüksek alarma aldı ve müşterileri kimlik bilgisi ya da para transferi isteyen mesajlara karşı uyardı.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "Monetary Authority of Singapore",
+      "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-statement-in-response-to-media-queries-regarding-cybersecurity-incidents-at-fis",
+      "read_min": 2,
+      "date": "2026-12-03"
+    },
+    {
+      "title": "DoorDash: Saldırganlar otomatik yapay zekâ araçlarıyla bir açığı istismar edip veri çaldı",
+      "summary": "DoorDash, saldırganların otomatik yapay zekâ araçlarıyla bir zafiyeti kullanarak 22 Ekim–25 Kasım arasında sistemlerine eriştiğini açıkladı. Ad, e-posta, telefon ve adres bilgileri etkilendi; şirkete göre şifre, kart ve tam banka bilgileri sızmadı.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "read_min": 2,
+      "date": "2026-12-03"
+    }
+  ]
+}
