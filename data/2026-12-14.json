@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-14",
+  "label": "8–14 Aralık 2026",
+  "items": [
+    {
+      "title": "AB dijital avroda anlaştı: Ücretsiz, çevrimdışı da çalışan ve çoğu işyerinin kabul etmek zorunda olduğu ödeme aracı",
+      "summary": "Dijital avro, merkez bankası güvencesindeki dijital nakit; hesabı banka ya da postane gibi kurumlarda açılacak. Kişiden kişiye ödemeler ücretsiz olacak, çevrimdışı ödemeler nakit kadar gizli tasarlanıyor ve elde tutma limiti olacak (Lagarde'a göre yaklaşık 3.000 avro). Çoğu işyeri kabul etmek zorunda. Pilot 2027'nin ikinci yarısında, kullanım 2029'da başlayacak.",
+      "category": "ai",
+      "region": "dunya",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/10/eu-agrees-digital-euro-in-push-to-break-reliance-on-visa-and-mastercard",
+      "read_min": 2,
+      "coverage": 8,
+      "more": [
+        {
+          "source": "The Brussels Times",
+          "url": "https://www.brusselstimes.com/2444630/eu-deal-sets-rules-for-digital-euro-launch-promises-privacy-and-free-services"
+        }
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Bankalar kendi yapay zekâ asistanlarına ödeme yetkisi veriyor: ING ve Starling",
+      "summary": "ING, müşterinin sohbetle verdiği talimatla ödeme yapan asistanını 2027'nin ilk çeyreğinde Hollanda'da açacak. İngiliz Starling'in Gemini tabanlı asistanı artık yeni alıcı tanımlayıp ödeme ve hesaplar arası transfer yapabiliyor; son onay müşteride. Ödeme ekranının yerini doğal dilde verilen talimat alıyor. ING henüz limit ve onay adımlarını açıklamadı.",
+      "category": "ai",
+      "region": "dunya",
+      "source": "PYMNTS",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ing-plans-q1-launch-for-ai-assistant-that-executes-customer-payments/",
+      "read_min": 2,
+      "coverage": 4,
+      "more": [
+        {
+          "source": "The Paypers (Starling)",
+          "url": "https://thepaypers.com/payments/news/starling-bank-makes-agentic-payments-available-in-its-app"
+        }
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Yapay zekâ ajanlarının ödemelerine tek kullanımlık kart ve anlık yetki kontrolü",
+      "summary": "Lithic'in Visa altyapısındaki yeni katmanı, müşteri onay verince ajana yalnızca o alışverişe sınırlı, tek kullanımlık bir kart token'ı veriyor; ajan gerçek kart numarasını görmüyor. Visa işlemi bu sınıra göre denetliyor. Ping Identity de ajan taleplerini müşterinin verdiği yetki ve risk kurallarına göre anında onaylayan, onay isteyen ya da reddeden aracını tüketici ajanlarına açtı.",
+      "category": "ai",
+      "region": "dunya",
+      "source": "The Paypers",
+      "url": "https://thepaypers.com/payments/news/lithic-launches-agentic-payments-layer-using-visa-intelligent-commerce",
+      "read_min": 2,
+      "more": [
+        {
+          "source": "The Paypers (Ping Identity)",
+          "url": "https://thepaypers.com/fraud-and-fincrime/news/ping-identity-extends-identity-for-ai-to-agents-acting-for-consumers"
+        }
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "title": "TEB, sohbetle ödeme ve işlem yapılan yapay zekâ asistanı TEB-AY'ı devreye aldı",
+      "summary": "TEB-AY, CEPTETEB uygulamasında menü ve tuşlama yerine yazışarak kart borcu sorgulama, ödeme ve günlük işlemleri yapmayı sağlıyor. Telefon bankacılığına da bağlı; ilk aşamada kredi kartı teslimat süreçlerini temsilciye bağlanmadan yönetiyor. Asistan müşterinin ihtiyacını analiz edip ürün de öneriyor. Hangi yapay zekâ modelinin kullanıldığı açıklanmadı.",
+      "category": "ai",
+      "region": "tr",
+      "source": "Finansın Gündemi",
+      "url": "https://www.finansingundemi.net/haber/tebden-yapay-zeka-destekli-akilli-yardimci-teb-ay/1917788",
+      "read_min": 2,
+      "coverage": 2,
+      "more": [
+        {
+          "source": "İşçi Haber",
+          "url": "https://www.iscihaber.net/ekonomi/tebden-yapay-zeka-destekli-bankacilik-hamlesi-teb-ay-musterilerle-bulusuyor/290646"
+        }
+      ],
+      "date": "2026-12-14"
+    },
+    {
+      "title": "WalletLink: Havale alıcısını gizlice değiştiren ve dekontu engelleyen tarayıcı eklentisi",
+      "summary": "Cleafy'nin bulduğu zararlı, fatura görünümlü e-postayla bulaşan Windows yazılımının Chrome'a şirket politikası yoluyla kurduğu bir eklenti. Müşteri havale başlattığında alıcıyı, bazen tutarı değiştiriyor; sahte ekranlarla tek kullanımlık kodu alıyor. Sonraki ekranlarda kurbana kendi girdiği bilgileri gösteriyor ve dekont indirmeyi engelliyor. İtalya ve Almanya'da 14 bankanın müşterileri hedefte.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "read_min": 3,
+      "coverage": 3,
+      "more": [
+        {
+          "source": "Malwarebytes",
+          "url": "https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers"
+        }
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Group-IB: Saldırganın yapay zekâ ajanı bir finans şirketinde 54 saat çalıştı",
+      "summary": "Group-IB, saldırgan sunucusundan kurtardığı kayıtlarla bir ajanın içeride 2.000'i aşkın saldırı şablonu ve 400 betik yazıp 15,6 milyon kayda ulaştığını gösterdi. Ajanlar unutulmuş sunucuları, iki aşamalı doğrulamasız hesapları ve limitsiz ödeme anahtarlarını sistematik tarıyor. Group-IB, bankalara siber ve fraud ekiplerini birleştirmeyi, ödeme anahtarlarına otomatik zarar limiti koymayı öneriyor.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "Group-IB",
+      "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
+      "read_min": 5,
+      "coverage": 4,
+      "more": [
+        {
+          "source": "GBHackers",
+          "url": "https://gbhackers.com/ai-powered-cyberattack-exposes-15-6-million-financial-records/"
+        }
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Avustralya ve Yeni Zelanda'da saldırı dalgası: NAB'ın dijital kanalları saatlerce kapandı",
+      "summary": "NAB'ın internet ve mobil bankacılığı, sistemi sahte trafikle boğan bir DDoS saldırısıyla yaklaşık beş saat çalışmadı; banka müşteri verisine erişilmediğini söyledi. Aynı gün iki büyük banka daha saldırıyı kesintisiz atlattı. Yeni Zelanda Merkez Bankası açıklar nedeniyle sitesini kapattı, ödeme sistemleri etkilenmedi. Aralığın ilk 10 gününde 25'ten fazla Avustralya kuruluşunda olay doğrulandı.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "Mortgage Professional",
+      "url": "https://www.mpamag.com/nz/news/general/reserve-bank-pulls-website-offline-amid-tasman-cyberattack-wave/600901",
+      "read_min": 3,
+      "coverage": 6,
+      "more": [
+        {
+          "source": "The Nightly",
+          "url": "https://thenightly.com.au/politics/australia/nab-online-services-restored-after-cyber-attack-disrupted-website-app-for-hours-c-23277965"
+        }
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "title": "NemesIIS: Saatler içinde istismar edilen IIS açığı için Türkiye genelinde tarama",
+      "summary": "ASP.NET'te, hazırlanmış bir web isteğiyle oturum açmadan sunucuda kod çalıştırmaya izin veren kritik bir zafiyet vardı; Microsoft Aralık güncellemesiyle kapattı. Yamanın ardından saatler içinde toplu istismar denemeleri başladı. Siber Güvenlik Başkanlığı ülke çapında tarama başlattı ve kurumlardan güncelleme, geriye dönük kayıt incelemesi istedi. IIS kullanan bankalar için de acil.",
+      "category": "siber",
+      "region": "tr",
+      "source": "ShiftDelete.Net",
+      "url": "https://shiftdelete.net/nemesiis-acigi-siber-guvenlik-baskanligi-uyari",
+      "read_min": 5,
+      "coverage": 7,
+      "more": [
+        {
+          "source": "Dark Reading",
+          "url": "https://darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+        }
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "title": "OpenAI, GPT-6.3 Astra'yı yayımladı: Ses ve görüntüyü doğrudan anlıyor, bir günü aşkın çalışabiliyor",
+      "summary": "Yeni model sesi ve videoyu metne çevirmeden doğrudan işliyor. Codex ve API'deki yeni kalıcı modda bir problem üzerinde 24 saate kadar kendi başına çalışabiliyor; bu modda araştırma düzeyi matematik testlerinde önceki en iyi skoru belirgin aştı. Ücretli planlarda kullanım limiti üç katına çıktı, API yanıtları yüzde 25 hızlandı.",
+      "category": "ai",
+      "region": "dunya",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "read_min": 10,
+      "coverage": 7,
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Google, Gemini ajanını Workspace'te genel kullanıma açtı; Claude ve OpenAI modelleri de seçilebilecek",
+      "summary": "Ajan tarayıcı kenar çubuğu yerine bulutta sürekli çalışıyor ve oturumlar arasında hafızasını koruyor. Çalışanlar kendi adlarına iş gören kişisel, ekipler de kendi kimliği olan ortak \"mini\" ajanlar kurabiliyor. Her görev yalıtılmış bir sanal makinede çalışıyor. Yöneticiler Anthropic'in Claude modellerini açabiliyor, OpenAI modelleri de önizlemeye geliyor.",
+      "category": "ai",
+      "region": "dunya",
+      "source": "VentureBeat",
+      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "read_min": 16,
+      "date": "2026-12-09"
+    },
+    {
+      "title": "KVKK 12 ihlal bildirimi yayımladı: Deichmann'da 841 bin müşterinin verisi etkilendi",
+      "summary": "Deichmann grubunun Almanya'daki eski bir veri aktarım sunucusuna izinsiz erişimde Türkiye'den 841.059 müşterinin kimlik, iletişim ve alışveriş verisi etkilendi. Listede Volt Lines, MediaMarkt, LG ve Türkiye Diyanet Vakfı da var.",
+      "category": "siber",
+      "region": "tr",
+      "source": "Memurlar.net",
+      "url": "https://www.memurlar.net/haber/1186775/kvkk-12-yeni-veri-ihlalini-duyurdu-listede-diyanet-vakfi-da-var.html",
+      "read_min": 3,
+      "coverage": 3,
+      "more": [
+        {
+          "source": "LOG",
+          "url": "https://log.com.tr/kvkk-lg-volt-lines-ve-deichmann-icin-veri-ihlali-bildirimleri-gecti"
+        }
+      ],
+      "date": "2026-12-10"
+    }
+  ]
+}
