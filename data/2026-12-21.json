@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-21",
+  "label": "15–21 Aralık 2026",
+  "items": [
+    {
+      "title": "AB Parlamentosu yeni ödeme kurallarını onayladı: Banka taklidi dolandırıcılığında tam iade, fraud verisi paylaşımı zorunlu",
+      "summary": "PSR ve PSD3 kabul edildi. Kendini müşterinin bankası gibi tanıtan dolandırıcıya kaptırılan para, polise ve bankaya bildirilirse tam iade edilecek. Alıcı adı-IBAN eşleşme kontrolü tüm AB havalelerine yayılıyor, bankalar arası fraud verisi paylaşımı zorunlu oluyor. İhbara rağmen sahte içeriği kaldırmayan platformlar, iadeyi yapan bankaya tazminat ödeyecek.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "The Paypers",
+      "url": "https://thepaypers.com/regulations/news/european-parliament-approves-psr-and-psd3-payment-services-rules",
+      "read_min": 3,
+      "coverage": 6,
+      "more": [
+        {
+          "source": "Stibbe (hukuki analiz)",
+          "url": "https://www.stibbe.com/publications-and-insights/what-changes-now-that-parliament-has-adopted-psd3-and-the-psr"
+        },
+        {
+          "source": "The Brussels Times",
+          "url": "https://www.brusselstimes.com/2451632/new-eu-rules-hold-payment-firms-liable-for-fraud-mandate-cash-access"
+        }
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Garanti BBVA firmalar için mobil ve internet şubeyi yeniledi; yapay zekâ asistanı Tüzel UGİ kurumsal müşterilere açıldı",
+      "summary": "Firmalara yönelik Garanti BBVA Mobil'de ana sayfa nakit akışını gösteriyor: günlük gelen, giden ve planlanan ödemeler, POS cirosu, kart ve kredi özetleri. İnternet Şube'de para gönderme, fatura ve döviz işlemleri tek bir hızlı erişim alanına toplandı. Bireysel müşterilerin kullandığı UGİ asistanı, Tüzel UGİ adıyla şirketlerin bankacılık sorularını doğal dilde yanıtlıyor.",
+      "category": "ai",
+      "region": "tr",
+      "source": "Fintechtime",
+      "url": "https://fintechtime.com/2026/12/garanti-bbva-firmalar-icin-dijital-bankacilik-kanallarini-yeniledi/",
+      "read_min": 3,
+      "coverage": 2,
+      "date": "2026-12-16"
+    },
+    {
+      "title": "TCMB, 2027 için EFT, FAST ve havale ücret tavanlarını yüzde 21 artırdı; hesaplama yöntemi değişti",
+      "summary": "Bankaların para transferinde alabileceği azami ücretler ve tutar dilimleri 1 Ocak 2027'den itibaren yüzde 21 yükseliyor. Artış artık geçmiş enflasyona değil, gelecek yılın enflasyon hedefine göre belirleniyor. Mobil ve internet bankacılığı yine en ucuz kanal; ATM ve şube işlemlerinde tavanlar birkaç kat yüksek.",
+      "category": "ai",
+      "region": "tr",
+      "source": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/tcmb-den-bankacilik-ucretlerine-yeni-duzenleme-3798164",
+      "read_min": 3,
+      "coverage": 3,
+      "date": "2026-12-18"
+    },
+    {
+      "title": "GhostBroker: Sahte yatırım platformuyla yayılan, 133 istismarla telefonu ele geçiren Android zararlısı",
+      "summary": "ESET'in bulduğu zararlı, AuroraEx adlı sahte yatırım platformu üzerinden mağdura elle yükletiliyor. 133 farklı istismar profiliyle cihazda tam yetki (root) alıyor; erişilebilirlik ve ekran kaydı izinlerini kullanıcıya sormadan kendine veriyor. Ardından ekranı canlı izleyip telefonu uzaktan yönetiyor. iOS sürümü ücretsiz VPN kılığında 150'den fazla kripto cüzdanın verisini hedefliyor.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices",
+      "read_min": 3,
+      "coverage": 5,
+      "more": [
+        {
+          "source": "eSecurity Planet",
+          "url": "https://www.esecurityplanet.com/malware/news-ghostbroker-darkswordbroker-auroraex-malware/"
+        }
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Banka destek aracı gibi görünen 19 Firefox eklentisi kurumsal internet şubesi şifrelerini ve tek kullanımlık kodları çaldı",
+      "summary": "Socket'in bulduğu eklentiler Mozilla'nın resmî mağazasında \"tanılama aracı\" olarak yayımlandı ve Banco do Brasil'in kurumsal müşterilerini hedefledi. Dolandırıcılar banka destek ekibi gibi arayıp \"hesabınız 24 saatte kapanacak\" baskısıyla eklentiyi kurdurdu. Eklenti form verilerini ve çerezleri topluyor, tam ekran sahte pencereyle tek kullanımlık kod istiyor, iş bitince kendini sessizce siliyordu.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "read_min": 4,
+      "coverage": 4,
+      "more": [
+        {
+          "source": "SC Media",
+          "url": "https://scworld.com/brief/malicious-firefox-add-ons-target-banco-do-brasil-corporate-customers"
+        }
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Kart bilgisi çalan kodlar güvenilir CDN'lerden yükleniyor, yalnızca ödeme sayfasında uyanıyor",
+      "summary": "Saldırganlar kart kopyalama (skimmer) kodunu jsDelivr gibi sitelerin zaten izin verdiği kaynaklardan, popüler kütüphane kılığında sunuyor. Kod ödeme düğmesi görünene kadar uyuyor; çalınan kart numarası ve CVV WebRTC kanalıyla dışarı aktarıldığı için ağ denetimlerinden kaçıyor. Lowe's ve çok sayıda e-ticaret sitesinde görüldü. Ana sayfa taraması temiz görünse de ödeme sayfası ayrıca test edilmeli.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "read_min": 6,
+      "coverage": 2,
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Hostile Harbor: Tek bir MFA onayıyla Microsoft 365 hesabını 18 saniyede ele geçiren oltalama kiti",
+      "summary": "Saldırı, ele geçirilmiş iş ortaklarından gelen sahte fatura veya e-imza e-postalarıyla başlıyor. Kurban şifresini girip MFA'yı onayladığında oturum saldırgana geçiyor ve vakaların yüzde 80'i tamamen otomatik ilerliyor. Kit hesaba kendi doğrulayıcı uygulamasını eklediği için şifre değiştirmek yetmiyor. Huntress, passkey gibi oltalamaya dayanıklı MFA öneriyor.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds",
+      "read_min": 3,
+      "coverage": 5,
+      "more": [
+        {
+          "source": "Huntress (araştırma)",
+          "url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit"
+        }
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Cash App'in sahibi Block, kara para kontrollerini gevşettiği için 964 milyon dolar ödeyecek",
+      "summary": "ABD Adalet Bakanlığı ile uzlaşmada Block, büyüme yavaşlarken yasaklı kullanıcıların yeniden hesap açmasını engelleyen kontrolleri kaldırdığını kabul etti. Kişi başına hesap sınırı olmadığından 2020'de 2.305 kimlik numarasıyla 269 bin hesap açıldı ve sahte işsizlik ödemeleri uygulamadan aktı. Şirket artık hesap limiti, sıkı kimlik doğrulama ve riskli işlemi anında durdurma araçları kullandığını söylüyor.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/block-cash-app-settlement-964m-doj-money-laundering",
+      "read_min": 5,
+      "coverage": 5,
+      "date": "2026-12-18"
+    },
+    {
+      "title": "İspanya'nın kart altyapısı Redsys'e saldırı: Online alışverişte girilen yüz binlerce kartın numarası ve CVV'si çalındı",
+      "summary": "Saldırganlar 27-30 Kasım'da Redsys'in e-ticaret ödeme sayfasına sızıp kart bilgisini elle giren alıcıların numara, son kullanma tarihi ve CVV'sini aldı. Redsys 500 bin kart diyor, banka kaynakları 2-3 milyon. Fiziki POS, Bizum ve kayıtlı kartla ödemeler etkilenmedi. Bankalar kartları yeniliyor; müşterilere işlem bildirimlerini açmaları ve olayı bahane eden mesajlara karşı dikkatli olmaları öneriliyor.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed",
+      "read_min": 2,
+      "coverage": 8,
+      "more": [
+        {
+          "source": "The Paypers",
+          "url": "https://thepaypers.com/fraud-and-fincrime/news/redsys-data-breach-exposes-up-to-3-million-spanish-bank-cards"
+        },
+        {
+          "source": "Xataka",
+          "url": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana"
+        }
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "title": "ABD'de ödeme işlemcisi CSG Forte'ye \"yapay zekâ destekli\" saldırı: Kart, ACH ve fatura ödemeleri günlerce durdu",
+      "summary": "CSG, 16-17 Aralık'taki saldırıyı \"yapay zekâ destekli\" olarak niteledi ve sistemlerini kapattı; nasıl girildiğini açıklamadı. Kart onayları, ACH transferleri ve online fatura ödemeleri durunca su idareleri, belediyeler ve kira platformları nakit ve çeke döndü, gecikme cezalarını askıya aldı. Hizmetler 20 Aralık'ta kademeli açılmaya başladı; FBI soruşturuyor.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "ForeThreat",
+      "url": "https://forethreat.com/news/csg-forte-security-outage-dec-2026/",
+      "read_min": 8,
+      "coverage": 5,
+      "more": [
+        {
+          "source": "WJLA (DC Water)",
+          "url": "https://wjla.com/news/local/dc-water-says-customer-data-not-compromised-in-csg-cybersecurity-billing-incident"
+        }
+      ],
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Portekiz'in en büyük bankası CGD siber saldırı sonrası internet şubesini ve mobil uygulamayı kapattı",
+      "summary": "Caixa Geral de Depósitos, 20 Aralık'ta kendi güvenlik sistemlerinin tespit ettiği saldırı üzerine web sitesini ve uygulamasını önlem olarak durdurdu. Kartlar, ATM'ler ve transferler çalışmaya devam ediyor; banka müşteri verisine erişildiğine dair iz bulmadığını söylüyor. Müşterilere olayı bahane edip kişisel bilgi isteyen mesajlara karşı uyarı yapıldı.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "The Paypers",
+      "url": "https://thepaypers.com/fraud-and-fincrime/news/caixa-geral-de-depositos-suspends-app-after-cyberattack",
+      "read_min": 2,
+      "coverage": 2,
+      "more": [
+        {
+          "source": "The CyberSec Guru",
+          "url": "https://thecybersecguru.com/news/cgd-cyberattack-caixa-geral-de-depositos/"
+        }
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Google, siber savunmaya özel modeli Gemini Titanium'u yalnızca onaylı kurumlara açtı",
+      "summary": "Model açık bulma, açığın gerçekliğini istismarla kanıtlama, sızma testi ve yama üretme işlerini yapıyor. Önceki Gemini modellerinde olmayan üç yetenek ekleniyor: zararlı yazılımı tersine mühendislikle çözme, güvenlik operasyon merkezine destek ve başka yapay zekâ sistemlerine saldırı testi. Erişim şimdilik yalnızca kritik altyapı işletmecileri gibi doğrulanmış kurumlara açık.",
+      "category": "ai",
+      "region": "dunya",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "read_min": 10,
+      "coverage": 5,
+      "more": [
+        {
+          "source": "PYMNTS",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-astra-gemini-titanium-headline-big-week-frontier-ai/"
+        }
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Kaspersky: Türkiye'deki kamu ve savunma kurumlarını hedef alan casusluk kampanyası, ele geçirilmiş kurum içi e-postalarla yayılıyor",
+      "summary": "Saldırganlar ele geçirdikleri Zimbra webmail hesaplarından aynı kurumdaki çalışanlara TEKNOFEST, savunma fuarı gibi konularda zararlı belge bağlantısı gönderiyor. Belgedeki makro açılınca uzaktan erişim araçları ve bazı makinelerde tuş kaydedici kuruluyor. Kaspersky kampanyayı Dropping Elephant grubuna bağlıyor. Mesaj iç adresten geldiği için inandırıcı görünüyor.",
+      "category": "siber",
+      "region": "tr",
+      "source": "Para Dergi",
+      "url": "https://www.paradergi.com.tr/teknoloji/2026/12/18/turkiye-yi-hedef-alan-kamu-ve-savunma-kuruluslarina-yonelik-siber-casusluk-faaliyetleri-tespit-edildi",
+      "read_min": 4,
+      "coverage": 4,
+      "more": [
+        {
+          "source": "Fintechtime",
+          "url": "https://fintechtime.com/2026/12/kaspersky-turkiyeyi-de-hedef-alan-siber-casusluk-operasyonunu-ortaya-cikardi/"
+        }
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Teksas'taki IBC Bank'a çalışan kılığında sızıldı: Müşteri hesap ve sosyal güvenlik numaraları çalınıp fidye istendi",
+      "summary": "Saldırgan şirket personelini taklit ederek içeri girdi, müşterilerin adını, hesap numarasını ve sosyal güvenlik numarasını aldı, ardından verileri yaymamak için para istedi. Etkilenen kişi sayısı açıklanmadı.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "American Banker",
+      "url": "https://americanbanker.com/news/attacker-posing-as-staff-steals-texas-bank-s-customer-data",
+      "read_min": 4,
+      "coverage": 3,
+      "date": "2026-12-15"
+    },
+    {
+      "title": "KVKK: Teknosa'nın sitesindeki açıktan müşterilerin teslimat ve sipariş bilgileri sızdı",
+      "summary": "Sepet ve ödeme adımındaki bir açık nedeniyle ad, telefon, adres ve sipariş tutarları ele geçirildi; açık 7 Aralık'ta kapatıldı. Bir saldırgan 40 binden fazla kayıt sattığını iddia ediyor, şirket şimdilik 28 kişiyi doğruladı.",
+      "category": "siber",
+      "region": "tr",
+      "source": "Webtekno",
+      "url": "https://www.webtekno.com/kvkk-teknosa-erikli-su-veri-ihlali-bildirimleri-h230818.html",
+      "read_min": 2,
+      "coverage": 3,
+      "date": "2026-12-16"
+    }
+  ]
+}
