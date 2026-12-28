@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-28",
+  "label": "22–28 Aralık 2026",
+  "items": [
+    {
+      "title": "Çin'de yapay zekâ destekli saldırı: Şirketlerin bankaya bağlı yazılımlarından sahte ödeme talimatı gönderildi",
+      "summary": "Saldırganlar yapay zekâ araçlarıyla şirketlerin kurumsal kaynak planlama (ERP) ve ofis yazılımlarındaki açıkları kullandı. Kodu değiştirip bu yazılımların bankaya doğrudan bağlantısından yetkisiz ödeme talimatı gönderdiler; 50'den fazla ödeme kuruluşu hedef alındı. Bankalar yeni alıcıya ödemelere ek onay, gece işlemlerine kısıt ve düşük limit getiriyor.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "Bloomberg (Insurance Journal)",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/28/897120.htm",
+      "read_min": 3,
+      "coverage": 3,
+      "more": [
+        {
+          "source": "Anadolu Ajansı",
+          "url": "https://www.aa.com.tr/en/asia-pacific/ai-assisted-cyberattacks-target-chinas-financial-payment-systems-report/4172566"
+        }
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Yapı Kredi, Swift'in yeni ödeme şemasına katıldı: Yurt dışı transfer yaklaşık 35 dakikada ulaşıyor",
+      "summary": "Geleneksel Swift transferinde süre ve kesintiler önceden tam bilinmeyebiliyor. Swift Payment Scheme ile para işlem gününde yaklaşık 35 dakikada alıcıya varıyor. Müşteri tüm masrafları ve alıcıya geçecek net tutarı göndermeden önce görüyor, sonradan ek ücret çıkmıyor. İlk aşamada ABD, Almanya, İngiltere ve Çin'e mobil ve internet şubeden kullanılabiliyor.",
+      "category": "ai",
+      "region": "tr",
+      "source": "DHA",
+      "url": "https://www.dha.com.tr/ekonomi/yapi-krediden-swift-ile-uluslararasi-para-transferlerinde-yeni-nesil-odeme-donemi-3006960",
+      "read_min": 2,
+      "coverage": 3,
+      "more": [
+        {
+          "source": "Banka Dünyası",
+          "url": "https://bankadunyasi.com/yapi-kredi-swift-35-dakika/"
+        }
+      ],
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Zscaler: Android zararlıları yapay zekâyı dağıtım ve cihazı yönetmek için kullanmaya başladı",
+      "summary": "PromptSpy ekran içeriğini Gemini'ye gönderiyor, telefonda atılacak adıma model karar veriyor. Zararlı uygulamalar yapay zekâyla hızla üretilen sahte sitelerden yayılıyor; kapatılan alan adının yerine hemen yenisi açılıyor. Anatsa gibi bankacılık trojanları Google Play'e temiz uygulama olarak girip zararlı özelliği sonradan güncellemeyle ekliyor. Finansal fraud zararlılarının etkinliği bir yılda %176 arttı.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+      "read_min": 3,
+      "more": [
+        {
+          "source": "Zscaler ThreatLabz (rapor, 17 Aralık)",
+          "url": "https://www.zscaler.com/blogs/security-research/threatlabz-2026-mobile-report-how-ai-reshaping-android-malware"
+        }
+      ],
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Kart bilgisi çalan kod, WebRTC kanalıyla 300'den fazla ödeme sayfasına yerleşti",
+      "summary": "Guardio Labs'ın bulduğu PartyLine kampanyasında saldırganlar sitenin zaten güvendiği bir dosyaya tek satır kod ekliyor. Kod, sayfada CVV alanı belirince WebRTC bağlantısı açıp kart numarası, son kullanma tarihi ve CVV'yi çalan küçük bir yazılım indiriyor. Bu trafik olağan web isteklerinde ve güvenlik politikalarında görünmediği için tespiti zor. Hedefler arasında vergi, fatura ve ceza ödeme sayfaları var.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "read_min": 6,
+      "date": "2026-12-24"
+    },
+    {
+      "title": "MİT, yasa dışı bahis ve dolandırıcılık gelirlerini taşıyan \"AlfaSystems\" ödeme altyapısını çökertti",
+      "summary": "Aynı kişinin geliştirdiği, farklı adlarla çalışan ödeme sistemleri 100'den fazla yasa dışı bahis sitesine hizmet veriyor, dolandırıcılık gelirlerini de aktarıyordu. Para yaklaşık 20 bin elektronik para hesabı ve 11.703 banka hesabı üzerinden dolaştırılıyordu. MASAK bu hesapları kapattı, sistemin 18 sitesi devre dışı bırakıldı. Bağımsız suç şebekeleri aynı ödeme aracılarını ortak kullanıyordu.",
+      "category": "fraud",
+      "region": "tr",
+      "source": "NTV",
+      "url": "https://www.ntv.com.tr/turkiye/mitten-siber-suclarin-finansal-altyapisina-operasyon-1757386",
+      "read_min": 4,
+      "coverage": 2,
+      "more": [
+        {
+          "source": "Milli Gazete",
+          "url": "https://www.milligazete.com.tr/yasa-disi-bahis-ve-dolandiriciligin-finans-agina-darbe-siber-suclarin-milyarlik-para-trafigi-desifre-edildi"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Kaspersky: Türkiye'de dolandırıcılık aramalarında sigorta iadesi ve sahte SPK lisansı öne çıkıyor",
+      "summary": "Kaspersky Who Calls verilerine göre 2026'da kullanıcıların %58'i spam, %7'si dolandırıcılık amaçlı aramayla karşılaştı. Bir yöntemde sigortacı ya da banka temsilcisi gibi arayanlar prim iadesi için önce ödeme istiyor. Diğerinde SPK lisansı olduğunu iddia edenler kurbanı sahte yatırım platformuna yönlendiriyor. Telefonda kod ve şifre paylaşılmamalı, talep bankayı doğrudan arayarak doğrulanmalı.",
+      "category": "fraud",
+      "region": "tr",
+      "source": "CNN Türk",
+      "url": "https://www.cnnturk.com/teknoloji/kullanicilarin-58-35i-spam-aramalarin-hedefi-oldu-3513036",
+      "read_min": 2,
+      "coverage": 2,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "INTERPOL'ün HAECHI-VII operasyonu: Sahte emanet platformları ve sahte ödeme dekontlarıyla dolandırıcılık",
+      "summary": "48 ülkenin katıldığı beş aylık operasyon sesli oltalama, romantik dolandırıcılık, yatırım dolandırıcılığı ve iş e-postası ele geçirme (BEC) vakalarını hedef aldı. Öne çıkan yöntemde kurbanlar kriptolarını dolandırıcıların yönettiği sahte emanet (escrow) platformlarında satmaya ikna edildi. Ardından sahte ödeme kanıtı gösterilip parayı serbest bırakmak için ek ücret ve kişisel bilgi istendi.",
+      "category": "fraud",
+      "region": "dunya",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "read_min": 3,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "ECB: Bankalardaki siber olaylar bir yılda ikiye katlandı; halka acil durum için nakit tutma tavsiyesi",
+      "summary": "ECB Denetim Kurulu üyesi Anneli Tuominen'e göre bankaların bildirdiği siber olaylar 45'ten 90'a çıktı. ECB, yapay zekâdaki ilerlemeyi ve bankaların ortak hizmet sağlayıcılara bağımlılığını sistemik risk olarak görüyor. Tuominen AB düzeyinde merkezi bir siber savunma otoritesi istedi. İsviçre de internet bankacılığı, ATM ve kartların aynı anda durabileceği uyarısıyla halka bir haftalık nakit önerdi.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/en/europe/ecb-warns-of-rising-cyber-threats-to-banks-amid-ai-boom/4166598",
+      "read_min": 2,
+      "coverage": 4,
+      "more": [
+        {
+          "source": "Swissinfo",
+          "url": "https://www.swissinfo.ch/eng/various/authorities-advise-keeping-cash-reserves-at-home-due-to-cyberattacks/92591882"
+        }
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Maybank Singapur'un internet şubesine siber saldırı: Yetkisiz transferler sonrası web bankacılığı kapatıldı",
+      "summary": "Banka 24 Aralık'ta bazı hesaplarda olağandışı işlemler fark etti, ertesi gün Maybank2u SG web platformuna erişimi kısıtladı. Yaklaşık 1.160 müşteri etkilendi, 138'inin hesabından yetkisiz transfer yapıldı. Mobil bankacılık, kart ve ATM çalışıyor; transfer limitleri geçici olarak düşürüldü. Banka zararı karşılayacak, MAS tüm finans kuruluşlarını benzer saldırılara karşı uyardı.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "Malay Mail",
+      "url": "https://www.malaymail.com/news/singapore/2026/12/28/maybank-singapore-to-reimburse-customers-after-cyber-breach-hits-1160-over-rm700000-moved-without-authorisation/248687",
+      "read_min": 2,
+      "coverage": 5,
+      "more": [
+        {
+          "source": "Reuters (Business Recorder)",
+          "url": "https://www.brecorder.com/news/40455606/malaysias-maybank-restricts-web-banking-in-singapore-after-cyberattack"
+        }
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Hindistan'da bankalara saldırı dalgası: Bank of India transferleri ve yeni alıcı eklemeyi durdurdu",
+      "summary": "Bank of India bazı müşteri giriş bilgilerinin ele geçirildiğinden şüphelenince internet şubede transferleri, QR ödemeleri ve yeni alıcı tanımlamayı durdurdu; mobil uygulama yalnızca görüntülemeye açık. Aynı hafta Indian Bank kötü amaçlı bot trafiği yüzünden internet şubesini kapattı, CSB Bank yetkisiz işlemler bildirdi. Olayların tek bir saldırgana bağlandığına dair kanıt yok.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "Outlook Money",
+      "url": "https://www.outlookmoney.com/banking/cyberattacks-hit-sbi-bank-of-india-and-six-other-banks-is-your-bank-among-them",
+      "read_min": 4,
+      "coverage": 5,
+      "more": [
+        {
+          "source": "Tech Times",
+          "url": "https://www.techtimes.com/articles/332995/20261225/bank-india-cyber-incident-halts-online-transfers-customer-logins-suspected-compromised.htm"
+        }
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "title": "Yunanistan'ın bankalar arası ödeme sistemi DIAS'a saldırı: Ad, telefon, vergi numarası ve IBAN sızdı",
+      "summary": "Yunanistan'ın bankalar arası ödemelerini işleten DIAS, 21 Aralık'ta fark ettiği saldırının yapay zekâ araçlarıyla yapıldığını açıkladı. Ödeme kanalları normal çalışıyor, usulsüz para hareketi olmadı. Sızan veriler ad soyad, cep telefonu, vergi numarası ve IBAN; etkilenen kişi sayısı açıklanmadı.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "Greek City Times",
+      "url": "https://greekcitytimes.com/2026/12/25/dias-cyberattack/",
+      "read_min": 2,
+      "coverage": 3,
+      "more": [
+        {
+          "source": "Crisis Monitor",
+          "url": "https://crisismonitor.gr/en/2026/12/23/reports-data-leak-dias-interbank-payments-system/"
+        }
+      ],
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Paribu'da sıcak cüzdan güvenlik olayı: Para yatırma ve çekme işlemleri durduruldu",
+      "summary": "Kripto borsası Paribu, internete bağlı \"sıcak\" cüzdanlarını etkileyen bir güvenlik olayı nedeniyle 23 Aralık gecesi TL ve kripto yatırma-çekme işlemlerini durdurdu. CEO Yasin Oral olayın sınırlı tutarda kaldığını, varlıkların çoğunun çevrim dışı soğuk cüzdanlarda durduğunu ve kullanıcı varlıklarının güvende olduğunu söyledi. Ayrıntılı teknik açıklama yapılmadı.",
+      "category": "siber",
+      "region": "tr",
+      "source": "Ekonomim",
+      "url": "https://www.ekonomim.com/finans/kripto-para/paribu-hacklendi-mi-coktu-mu-para-yatirma-ve-cekme-islemleri-neden-durduruldu-s1-haberi-939240",
+      "read_min": 4,
+      "coverage": 5,
+      "date": "2026-12-23"
+    },
+    {
+      "title": "İtalyan ödeme şirketi Nexi'den kart verisi çalındı; bazı işlemlerde CVV de ele geçirildi",
+      "summary": "Nexi, 10 Aralık'ta fark ettiği yetkisiz erişimde yaklaşık 42 bin işleme ait kart bilgilerinin çalındığını açıkladı; az sayıda vakada CVV de etkilendi. Şirkete göre bu veriler, uygulama onayı veya biyometri gibi güçlü kimlik doğrulama isteyen işlemler için tek başına yetmiyor. Müşterilerden şüpheli harcamaları bankalarına bildirmeleri istendi.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "read_min": 2,
+      "coverage": 5,
+      "more": [
+        {
+          "source": "Reuters (Business Recorder)",
+          "url": "https://www.brecorder.com/news/40455315"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Coinbase'in para yatırma sürecindeki bir hata istismar edildi; şirket kendi fonlarından kayıp verdi",
+      "summary": "Saldırganlar, gelen ödemenin hesaba ne zaman yansıyacağına karar veren yatırma servisindeki bir hatayla Coinbase'in kurumsal fonlarını çekti. Şirket müşteri fonlarının etkilenmediğini, sistemlerine sızılmadığını ve hatayı kapattığını söyledi. Zincir üstü analistler yaklaşık 80 milyon dolarlık çekim tespit etti; Coinbase bunun olayla bağını doğrulamadı.",
+      "category": "siber",
+      "region": "dunya",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+      "read_min": 2,
+      "coverage": 4,
+      "more": [
+        {
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+        }
+      ],
+      "date": "2026-12-25"
+    },
+    {
+      "title": "OpenAI, finans kurumlarına yönelik ChatGPT'ye GPT-6.3 Astra ve finansal arama ekledi",
+      "summary": "Bankalar ve yatırım şirketleri için sunulan ChatGPT for Financial Services artık GPT-6.3 Astra ile çalışıyor ve finansal verilere özel bir arama dizini kullanıyor. Şirket taraması, kazanç çağrısı dökümlerini kayıtla eşleştirme ve Excel, Word, PowerPoint eklentileri eklendi. Ekipler arası bilgi duvarı için ayrı çalışma alanları, rol bazlı yetki ve veri konumu seçimi sunuluyor.",
+      "category": "ai",
+      "region": "dunya",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "read_min": 6,
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Anthropic'in yapay zekâ tarayıcısı, açık kaynak projelerde 21 binden fazla açığın kapatılmasını sağladı",
+      "summary": "Claude tabanlı OSS Scanner Ekim'den bu yana yaklaşık 600 projeye 85 binden fazla zafiyet raporu ve önerilen düzeltme gönderdi; raporların dörtte biri kapatıldı. Kritik ve yüksek önemdeki bulguların yarısı 4,7 gün içinde giderildi. Curl ekibi ise 45 rapordan yalnızca 5'ini gerçek güvenlik sorunu saydı; bakımcıların iş yükü endişesi sürüyor.",
+      "category": "ai",
+      "region": "dunya",
+      "source": "SecurityWeek",
+      "url": "https://securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner",
+      "read_min": 3,
+      "coverage": 3,
+      "date": "2026-12-22"
+    }
+  ]
+}
